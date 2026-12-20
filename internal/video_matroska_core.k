@@ -1,4 +1,4 @@
-namespace core;
+namespace video_matroska_core;
 
 import std;
 

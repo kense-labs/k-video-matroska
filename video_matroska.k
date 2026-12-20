@@ -1,7 +1,7 @@
 namespace video_matroska;
 
 import std;
-import .internal.core;
+import .internal.video_matroska_core;
 
 struct MkvSpec {
     timecode_scale_ns: i64 = 1000000,
@@ -26,7 +26,7 @@ fn matroska_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn read_tracks(magic: const u8[:], req: MkvSpec&) -> MkvTracks {
-    if !core::valid_ebml_magic(magic) {
+    if !video_matroska_core::valid_ebml_magic(magic) {
         return MkvTracks { ok: false, rc: 1, .. };
     }
     if req.timecode_scale_ns <= 0 {
