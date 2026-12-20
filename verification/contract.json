@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K Matroska/EBML 多轨封装校验器，验证 EBML 魔数(0x1A45DFA3)、时间基准刻度与音视频/字幕轨计数。",
+  "domain": "EBML 签名、时间刻度与视频/音频/字幕轨组合共 24 组多轨验证。",
+  "mutant": [
+    "    if total <= 0 || total > 64 {",
+    "    if total < 0 || total > 64 {"
+  ]
+}
