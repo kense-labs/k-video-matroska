@@ -1,6 +1,6 @@
 # k-video-matroska
 
-K1583 · 多轨封装 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1583 · 多轨封装 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K Matroska/EBML 多轨封装校验器，验证 EBML 魔数(0x1A45DFA3)、时间基准刻度与音视频/字幕轨计数。
 
@@ -11,7 +11,7 @@ K1583 · 多轨封装 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import video_matroska;`：
 
 ```sh
-k add kense-labs/k-video-matroska --version "^0.1.0"
+k add kense-labs/k-video-matroska --version "^0.1.1"
 k lock
 k audit
 ```
