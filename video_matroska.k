@@ -17,7 +17,7 @@ struct MkvTracks {
     has_video:    bool = false,
 }
 
-fn matroska_diagnostic(rc: i64) -> const u8[:] {
+inline fn matroska_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_ebml_magic"; }
     if rc == 2 { return "invalid_timecode_scale"; }
@@ -25,7 +25,7 @@ fn matroska_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn read_tracks(magic: const u8[:], req: MkvSpec&) -> MkvTracks {
+inline fn read_tracks(magic: const u8[:], req: MkvSpec&) -> MkvTracks {
     if !video_matroska_core::valid_ebml_magic(magic) {
         return MkvTracks { ok: false, rc: 1, .. };
     }
